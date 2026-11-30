@@ -15,6 +15,16 @@
   ## Education
   - Western Governors University – Bachelor of Science, Cybersecurity and Information Assurance (In Progress) August 2026-Current
 
+  ## Relevant Coursework:
+  - Digital Forensics in Cybersecurity (D829)
+  - Information Systems Security (C845)
+  - Managing Information Security (D832)
+  - Introduction to Cryptography (D830)
+  - Legal Issues in Information Security (D828)
+  - Fundamentals of Information Security (D827)
+  - Network and Security – Foundations (D315)
+  - Scripting and Programming – Foundations (D278)
+
   ## Skills
 
   | Skill                                              | Associated Project |
@@ -25,6 +35,12 @@
   | Linux Server Administration and Docker             | <a href="https://github.com/GrimmKeiffer/Server">Home Lab Server</a> |
   | Secure Remote Access (Tailscale, Cloudflare Tunnel, SSH Keys) | <a href="https://github.com/GrimmKeiffer/Server">Home Lab Server</a> |
   | Self-Hosted AI Agent and Automation (Python)       | <a href="https://github.com/GrimmKeiffer/Server">Home Lab Server</a> |
+  | Digital Forensics (Autopsy, Deleted File Recovery, Windows Event Log Analysis) | WGU D829 |
+  | Incident Analysis and Threat Classification from Logs | WGU C845 / D832 |
+  | Access Control and Least Privilege (RBAC, NIST SP 800-53, CIS Controls) | WGU D832 |
+  | Cryptography (Symmetric/Asymmetric Encryption, Hashing) | WGU D830 |
+  | Security Compliance and Legal Frameworks | WGU D828 |
+  | Python Scripting and Automation (Discord AI agent with tool use, approval-gated command execution) | <a href="https://github.com/GrimmKeiffer/Server">Home Lab Server</a> |
 
   ## Tools
 
@@ -41,6 +57,7 @@
       <img src="https://img.shields.io/badge/Wazuh-blue?logo=wazuh&logoColor=white&style=for-the-badge" />
       <img src="https://img.shields.io/badge/Monday%20Monitor-blue?logo=monday&logoColor=white&style=for-the-badge" />
       <img src="https://img.shields.io/badge/Windows%20Event%20Logs-red?logo=windows&logoColor=white&style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Autopsy-2E3440?style=for-the-badge" />
   </div>
 
   ### SIEM
